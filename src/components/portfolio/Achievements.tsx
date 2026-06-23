@@ -9,8 +9,6 @@ const achievements = [
     title: "Ease the Error Hackathon",
     subtitle: "1st Place",
     description: "Won the Ease the Error Hackathon by developing an innovative solution within a limited timeframe, showcasing teamwork, problem-solving, and technical skills.",
-    link: "#",
-    linkText: "View Certificate",
     color: "from-primary/20 to-primary/5",
     iconColor: "text-primary"
   },
@@ -19,7 +17,7 @@ const achievements = [
     badge: "National Level",
     title: "Smart India Hackathon 2025",
     subtitle: "Grand Finalist",
-    description: "Selected for the grand finale among thousands of teams nationwide for our solution \"Fasal Sahayak\".",
+    description: "Selected for the grand finale among thousands of teams nationwide.",
     link: "#sih-journey",
     linkText: "View Journey",
     color: "from-primary/20 to-primary/5",
@@ -51,7 +49,7 @@ const Achievements = () => {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
   return (
-    <section id="achievements" className="py-32 relative overflow-hidden" ref={ref}>
+    <section id="achievements" className="py-16 relative overflow-hidden" ref={ref}>
       {/* Animated background elements */}
       <motion.div
         className="absolute right-0 top-0 w-80 h-80 bg-primary/5 morph-shape animate-float -z-10"
@@ -84,7 +82,7 @@ const Achievements = () => {
 
       <div className="container">
         <motion.div
-          className="text-center mb-16"
+          className="text-center mb-10"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}

@@ -9,14 +9,14 @@ const ResumePreview = () => {
   const resumeUrl = "/resume/BALAMURUGAN_G_RESUME.pdf";
 
   const highlights = [
-    { icon: Briefcase, label: "Experience", value: "Data Science & Backend Intern" },
+    { icon: Briefcase, label: "Experience", value: "Summer Intern at Zoho,\nIntern at Dataswitch" },
     { icon: GraduationCap, label: "Education", value: "B.E. Computer Science" },
     { icon: Code, label: "Skills", value: "Python, React, ML, SQL" },
     { icon: Award, label: "Achievement", value: "SIH 2025 Grand Finalist" },
   ];
 
   return (
-    <section id="resume" className="py-32 relative overflow-hidden" ref={ref}>
+    <section id="resume" className="py-16 relative overflow-hidden" ref={ref}>
       {/* Background decorations */}
       <motion.div
         className="absolute left-0 bottom-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10"

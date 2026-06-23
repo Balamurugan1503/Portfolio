@@ -1,11 +1,11 @@
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
-import { 
-  Trophy, 
-  Rocket, 
-  Users, 
-  Target, 
-  Clock, 
+import {
+  Trophy,
+  Rocket,
+  Users,
+  Target,
+  Clock,
   Sparkles,
   ChevronRight,
   Zap,
@@ -59,35 +59,35 @@ const highlights = [
 ];
 
 const galleryImages = [
-  { 
-    src: sihImg6, 
-    title: "Team Formation", 
-    desc: "Assembled our team at SVCE, organizing roles and technical expertise in AI/ML, Backend, and Frontend." 
+  {
+    src: sihImg6,
+    title: "Team Formation",
+    desc: "Assembled our team at SVCE, organizing roles and technical expertise in AI/ML, Backend, and Frontend."
   },
-  { 
-    src: sihImg3, 
-    title: "Internal Hackathon", 
-    desc: "Competing in the college selection rounds, refining our project statements and system designs." 
+  {
+    src: sihImg3,
+    title: "Internal Hackathon",
+    desc: "Competing in the college selection rounds, refining our project statements and system designs."
   },
-  { 
-    src: sihImg2, 
-    title: "PPT Presentation", 
-    desc: "Demonstrating crop recommendation solutions and agricultural database parameters to evaluators." 
+  {
+    src: sihImg2,
+    title: "PPT Presentation",
+    desc: "Demonstrating crop recommendation solutions and agricultural database parameters to evaluators."
   },
-  { 
-    src: sihImg4, 
-    title: "Top 500 Selection", 
-    desc: "Selected nationwide in the Top 500 to qualify for the Grand Finale among thousands of entrants." 
+  {
+    src: sihImg4,
+    title: "Top 500 Selection",
+    desc: "Selected nationwide in the Top 500 to qualify for the Grand Finale among thousands of entrants."
   },
-  { 
-    src: sihImg1, 
-    title: "SIH Grand Finale", 
-    desc: "Deploying our crop advisory platform 'Fasal Sahayak' during the continuous 36-hour hackathon in Pune." 
+  {
+    src: sihImg1,
+    title: "SIH Grand Finale",
+    desc: "Deploying our crop advisory platform 'Fasal Sahayak' during the continuous 36-hour hackathon in Pune."
   },
-  { 
-    src: sihImg5, 
-    title: "Team Moments", 
-    desc: "Reviewing our Table 4 workspace materials, official swags, and student ID allocations." 
+  {
+    src: sihImg5,
+    title: "Team Moments",
+    desc: "Reviewing our Table 4 workspace materials, official swags, and student ID allocations."
   }
 ];
 
@@ -111,7 +111,7 @@ const SIHJourney = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [hoveredStep, setHoveredStep] = useState<number | null>(null);
   const [hoveredHighlight, setHoveredHighlight] = useState<number | null>(null);
-  
+
   // Carousel States
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [direction, setDirection] = useState<number>(0);
@@ -135,7 +135,7 @@ const SIHJourney = () => {
   };
 
   return (
-    <section id="sih-journey" className="py-20 relative overflow-hidden" ref={ref}>
+    <section id="sih-journey" className="py-12 relative overflow-hidden" ref={ref}>
       {/* Animated background highlights */}
       <motion.div
         className="absolute inset-0 -z-10"
@@ -150,7 +150,7 @@ const SIHJourney = () => {
       <div className="container px-4 md:px-8 max-w-6xl mx-auto">
         {/* Header */}
         <motion.div
-          className="text-center mb-12"
+          className="text-center mb-8"
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -185,7 +185,7 @@ const SIHJourney = () => {
 
         {/* Stats Row */}
         <motion.div
-          className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10"
+          className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.4, duration: 0.5 }}
@@ -212,7 +212,7 @@ const SIHJourney = () => {
                     background: "radial-gradient(circle at 50% 50%, rgba(163, 230, 83, 0.08), transparent 70%)"
                   }}
                 />
-                
+
                 <IconComponent className="h-6 w-6 text-[#A3E635] mx-auto mb-2.5 group-hover:scale-110 transition-transform duration-300" />
                 <div className="font-display text-lg md:text-xl font-bold text-foreground tracking-tight">
                   {stat.value}
@@ -226,8 +226,8 @@ const SIHJourney = () => {
         </motion.div>
 
         {/* Main Content Layout */}
-        <div className="grid lg:grid-cols-5 gap-8 items-stretch mb-16">
-          
+        <div className="grid lg:grid-cols-5 gap-8 items-stretch mb-10">
+
           {/* Hero Card */}
           <motion.div
             className="lg:col-span-2 bg-card/20 backdrop-blur-xl border border-border/30 rounded-3xl p-6 md:p-8 flex flex-col justify-between relative overflow-hidden group hover:border-[#A3E635]/30 hover:shadow-[0_0_30px_rgba(163,230,53,0.1)] transition-all duration-500"
@@ -253,17 +253,16 @@ const SIHJourney = () => {
                   </span>
                   SIH 2025 Grand Finalist
                 </span>
-                
+
                 <Trophy className="h-5 w-5 text-[#A3E635] animate-pulse" />
               </div>
 
               {/* Title & description */}
               <h3 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-foreground mb-4">
-                Fasal Sahayak
+                WasteWater Reuse
               </h3>
               <p className="text-sm text-muted-foreground leading-relaxed mb-6 font-medium">
-                Developing an innovative smart agriculture platform designed to support farmers nationwide.
-                Recognized for technical excellence and impact among thousands of ideas.
+                AI-powered WWTP Digital Portal with interactive visualizations, ML-based predictions, anomaly detection, treatment optimization, and smart recommendations.
               </p>
             </div>
 
@@ -357,14 +356,14 @@ const SIHJourney = () => {
         </div>
 
         {/* Separator */}
-        <div className="w-full h-px bg-border/20 mb-16" />
+        <div className="w-full h-px bg-border/20 mb-10" />
 
         {/* Fullscreen Modern Image Carousel Gallery */}
         <div className="relative w-full max-w-4xl mx-auto flex flex-col items-center">
-          
+
           {/* Carousel Frame Wrapper */}
           <div className="relative w-full aspect-[16/10] md:aspect-[16/9] rounded-[24px] overflow-hidden border border-border/30 shadow-[0_0_40px_rgba(163,230,53,0.04)] group select-none">
-            
+
             {/* Sliding animation container */}
             <div className="absolute inset-0 w-full h-full bg-black/20">
               <AnimatePresence initial={false} custom={direction}>
@@ -398,7 +397,7 @@ const SIHJourney = () => {
                     className="w-full h-full object-cover transition-transform ease-out scale-100 group-hover:scale-105 pointer-events-none select-none"
                     style={{ transitionDuration: "1200ms" }}
                   />
-                  
+
                   {/* Dark overlay gradient */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/30 pointer-events-none" />
                 </motion.div>
@@ -423,7 +422,7 @@ const SIHJourney = () => {
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
-            
+
             <button
               onClick={(e) => { e.stopPropagation(); handleNext(); }}
               className="absolute right-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/30 border border-white/10 flex items-center justify-center text-white hover:bg-[#A3E635] hover:text-black transition-colors duration-300 shadow-md backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300"
@@ -433,18 +432,7 @@ const SIHJourney = () => {
 
           </div>
 
-          {/* Glassmorphism Caption Panel BELOW the image */}
-          <div className="w-full max-w-4xl mt-6 rounded-2xl bg-card/20 backdrop-blur-xl border border-border/30 p-5 flex flex-col text-center hover:shadow-[0_0_15px_rgba(163,230,53,0.08)] transition-all duration-300">
-            <span className="text-[10px] font-bold tracking-widest text-[#A3E635] uppercase mb-1 block">
-              SIH 2025 Journey Milestone
-            </span>
-            <h4 className="font-display text-lg md:text-xl font-bold text-foreground mb-1 tracking-tight">
-              {galleryImages[currentIndex].title}
-            </h4>
-            <p className="text-xs md:text-sm text-muted-foreground font-medium leading-relaxed max-w-2xl mx-auto">
-              {galleryImages[currentIndex].desc}
-            </p>
-          </div>
+
 
           {/* Dot Indicators */}
           <div className="flex justify-center gap-2.5 mt-6">
@@ -457,8 +445,8 @@ const SIHJourney = () => {
                 }}
                 className={cn(
                   "w-2 h-2 rounded-full transition-all duration-350",
-                  index === currentIndex 
-                    ? "bg-[#A3E635] w-6" 
+                  index === currentIndex
+                    ? "bg-[#A3E635] w-6"
                     : "bg-muted-foreground/30 hover:bg-[#A3E635]/50"
                 )}
               />
@@ -467,7 +455,7 @@ const SIHJourney = () => {
 
           {/* SVCE Bottom Quote */}
           <motion.div
-            className="max-w-2xl mx-auto text-center mt-12 mb-6 px-4"
+            className="max-w-2xl mx-auto text-center mt-8 mb-6 px-4"
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

@@ -6,9 +6,9 @@ const About = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   const stats = [
-    { number: 5, suffix: "+", label: "Academic & Personal Projects" },
-    { number: 1, suffix: "", label: "Internship" },
-    { number: 2025, suffix: "", label: "SIH Finalist" }
+    { number: 2, suffix: "", label: "Internship" },
+    { number: 2025, suffix: "", label: "SIH Finalist" },
+    { number: 1, suffix: "", label: "Hackathon Winner" }
   ];
 
   // Animated counter component
@@ -45,7 +45,7 @@ const About = () => {
   };
 
   return (
-    <section id="about" className="py-32 relative overflow-hidden" ref={ref}>
+    <section id="about" className="py-16 relative overflow-hidden" ref={ref}>
       {/* Animated decorative elements */}
       <motion.div
         className="absolute right-0 top-0 w-[500px] h-[500px] bg-primary/5 morph-shape -z-10"
@@ -194,7 +194,7 @@ const About = () => {
 
         {/* Stats with animated counters */}
         <motion.div
-          className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-24"
+          className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12"
           initial={{ opacity: 0, y: 60 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.7, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}

@@ -204,9 +204,8 @@ const Hero = () => {
         </motion.div>
       </motion.div>
 
-      {/* Main content */}
       <motion.div
-        className="container relative z-10 pt-32 pb-20"
+        className="container relative z-10 pt-20 pb-10"
         style={{ opacity, scale }}
       >
         <div className="max-w-5xl">

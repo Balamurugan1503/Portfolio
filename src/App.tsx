@@ -7,6 +7,7 @@ import { ThemeProvider } from "next-themes";
 import Index from "./pages/Index";
 import NSSQuotes from "./pages/NSSQuotes";
 import NotFound from "./pages/NotFound";
+import ScrollToTop from "./components/portfolio/ScrollToTop";
 
 const queryClient = new QueryClient();
 
@@ -17,6 +18,7 @@ const App = () => (
         <Toaster />
         <Sonner />
         <BrowserRouter>
+          <ScrollToTop />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/nss-quotes" element={<NSSQuotes />} />

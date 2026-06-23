@@ -33,45 +33,11 @@ const projects = [
     description: "Interactive 3D simulation of primary, secondary, and tertiary wastewater treatment stages to visualize reuse potential for industries.",
     tech: ["Three.js", "WebGL", "Data Viz"],
     preview: "Interactive 3D water treatment simulation",
-    github: "#",
-    live: "#",
+    github: "https://github.com/Balamurugan1503/WASTE-WATER-TREATEMENT-VISUALIZATION",
+    live: "https://waste-water-treatement-visualizatio.vercel.app/",
     featured: true,
     usesAI: false,
     color: "from-primary/15 to-accent/5"
-  },
-  {
-    title: "Cinema Booking",
-    subtitle: "Engine",
-    role: "Full Stack",
-    impact: "Real-time",
-    problem: "Traditional booking systems face race conditions and slow response times during peak hours.",
-    solution: "Engineered a high-concurrency system with real-time seat locking and optimized database queries.",
-    outcome: "Achieved sub-200ms response times and zero booking conflicts through transaction management.",
-    description: "High-concurrency booking system handling real-time seat locking and payments. Optimized SQL queries for sub-200ms response time.",
-    tech: ["SQL", "Node.js", "REST API"],
-    preview: "Real-time cinema booking system",
-    github: "#",
-    live: "#",
-    featured: false,
-    usesAI: false,
-    color: "from-primary/10 to-muted/5"
-  }, {
-    title: "Fasal Sahayak",
-    subtitle: "Crop Yield AI",
-    role: "ML Engineer",
-    impact: "92% Accuracy",
-    problem: "Farmers in Odisha lack accurate crop yield predictions, leading to poor planning and financial losses.",
-    solution: "Built an ML platform using soil & weather data to predict yields, helping farmers make data-driven decisions.",
-    outcome: "Achieved 92% prediction accuracy, selected as SIH 2025 Grand Finalist among thousands of teams.",
-    description: "Government of Odisha SIH Problem Statement. An AI platform predicting crop yields using soil & weather data to optimize farming strategies.",
-    tech: ["Python", "Scikit-Learn", "Flask", "React"],
-    preview: "ML-powered crop prediction platform",
-    github: "#",
-    live: "#",
-    featured: true,
-    usesAI: true,
-    aiDetails: "Scikit-Learn for regression models, feature engineering on agricultural data",
-    color: "from-primary/20 to-primary/5"
   }
 ];
 
@@ -100,7 +66,7 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-32 relative overflow-hidden" ref={ref}>
+    <section id="projects" className="py-16 relative overflow-hidden" ref={ref}>
       {/* Animated background elements */}
       <motion.div
         className="absolute right-0 bottom-0 w-96 h-96 bg-primary/5 morph-shape animate-blob -z-10"
@@ -117,7 +83,7 @@ const Projects = () => {
 
       <div className="container">
         <motion.div
-          className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-20"
+          className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}

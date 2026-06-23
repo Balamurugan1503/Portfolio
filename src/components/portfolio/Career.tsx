@@ -12,6 +12,7 @@ const experiences = [
     location: "Chennai, India",
     period: "April 2026 - May 2026",
     points: [
+      "Utilized Detective, Zoho's internal API recording and replay tool, to capture, analyze, and replay API requests, enabling efficient debugging, testing, and validation of application workflows",
       "Worked on software development tasks involving Java, SQL, and backend technologies.",
       "Designed and optimized database queries to improve application performance and data retrieval.",
       "Collaborated with team members to analyze requirements and develop scalable solutions.",
@@ -79,7 +80,7 @@ const Career = () => {
   const filteredExperiences = experiences.filter(e => e.type === activeTab);
 
   return (
-    <section id="career" className="py-32 relative overflow-hidden" ref={ref}>
+    <section id="career" className="py-16 relative overflow-hidden" ref={ref}>
       {/* Animated background decorations */}
       <motion.div
         className="absolute left-0 top-1/4 w-72 h-72 bg-muted-foreground/5 morph-shape -z-10"
@@ -117,7 +118,7 @@ const Career = () => {
 
       <div className="container">
         <motion.div
-          className="text-center mb-16"
+          className="text-center mb-10"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -156,7 +157,7 @@ const Career = () => {
 
         {/* Enhanced tabs with animated indicator */}
         <motion.div
-          className="flex justify-center gap-2 mb-16 relative"
+          className="flex justify-center gap-2 mb-10 relative"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.4, duration: 0.6 }}

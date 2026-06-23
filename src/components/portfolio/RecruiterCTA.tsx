@@ -32,7 +32,7 @@ const RecruiterCTA = () => {
   ];
 
   return (
-    <section className="py-20 relative overflow-hidden" ref={ref}>
+    <section className="py-12 relative overflow-hidden" ref={ref}>
       {/* Background gradient */}
       <motion.div
         className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent -z-10"
@@ -91,26 +91,24 @@ const RecruiterCTA = () => {
             </motion.h2>
 
             <motion.p
-              className="text-muted-foreground text-lg mb-8 max-w-xl"
+              className="text-muted-foreground text-lg mb-4 max-w-xl"
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.4 }}
             >
-              I'm actively seeking internship opportunities in software development, 
+              I'm actively seeking internship opportunities in software development,
               machine learning, and data science.
             </motion.p>
 
-            {/* Availability tags */}
             <motion.div
-              className="flex flex-wrap gap-3 mb-10"
+              className="flex flex-wrap gap-3 mb-6"
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : {}}
               transition={{ delay: 0.5 }}
             >
               {[
                 { icon: Briefcase, label: "Internship" },
-                { icon: Clock, label: "Full-time" },
-                { icon: CheckCircle, label: "Freelance" }
+                { icon: Clock, label: "Full-time" }
               ].map((tag, i) => (
                 <motion.span
                   key={tag.label}
@@ -137,11 +135,10 @@ const RecruiterCTA = () => {
                 <motion.a
                   key={item.label}
                   href={item.href}
-                  className={`group relative flex flex-col items-center text-center p-6 rounded-2xl border transition-all duration-300 ${
-                    item.primary 
-                      ? "bg-primary text-primary-foreground border-primary hover:shadow-lg hover:shadow-primary/20" 
+                  className={`group relative flex flex-col items-center text-center p-6 rounded-2xl border transition-all duration-300 ${item.primary
+                      ? "bg-primary text-primary-foreground border-primary hover:shadow-lg hover:shadow-primary/20"
                       : "bg-card border-border hover:border-primary/50 hover:bg-primary/5"
-                  }`}
+                    }`}
                   initial={{ opacity: 0, y: 20 }}
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ delay: 0.7 + i * 0.1 }}
@@ -149,9 +146,8 @@ const RecruiterCTA = () => {
                   whileTap={{ scale: 0.98 }}
                 >
                   <motion.div
-                    className={`w-12 h-12 rounded-xl flex items-center justify-center mb-3 ${
-                      item.primary ? "bg-primary-foreground/10" : "bg-primary/10"
-                    }`}
+                    className={`w-12 h-12 rounded-xl flex items-center justify-center mb-3 ${item.primary ? "bg-primary-foreground/10" : "bg-primary/10"
+                      }`}
                     whileHover={{ scale: 1.1, rotate: 5 }}
                   >
                     <item.icon className={`h-6 w-6 ${item.primary ? "text-primary-foreground" : "text-primary"}`} />

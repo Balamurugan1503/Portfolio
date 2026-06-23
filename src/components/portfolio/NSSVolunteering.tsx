@@ -8,7 +8,7 @@ const NSSVolunteering = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="nss" className="py-32 relative overflow-hidden" ref={ref}>
+    <section id="nss" className="py-16 relative overflow-hidden" ref={ref}>
       {/* Subtle background elements */}
       <motion.div 
         className="absolute right-0 top-1/4 w-64 h-64 bg-primary/5 rounded-full blur-3xl -z-10"
@@ -25,7 +25,7 @@ const NSSVolunteering = () => {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         >
           {/* Section header */}
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <motion.span 
               className="text-primary text-sm font-medium tracking-widest uppercase mb-4 inline-flex items-center gap-2"
               initial={{ opacity: 0 }}
@@ -72,7 +72,7 @@ const NSSVolunteering = () => {
 
           {/* Quote highlight */}
           <motion.div
-            className="relative bg-card border border-border rounded-2xl p-8 mb-12"
+            className="relative bg-card border border-border rounded-2xl p-8 mb-8"
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ delay: 0.6 }}

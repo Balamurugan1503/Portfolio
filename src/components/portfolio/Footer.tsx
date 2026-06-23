@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const Footer = () => {
   return (
-    <footer className="py-16 border-t border-border relative overflow-hidden">
+    <footer className="py-10 border-t border-border relative overflow-hidden">
       {/* Background pulse */}
       <motion.div
         className="absolute inset-0 bg-gradient-to-t from-primary/5 to-transparent -z-10"
@@ -54,7 +54,7 @@ const Footer = () => {
 
         {/* Large background text */}
         <motion.div
-          className="mt-16 overflow-hidden"
+          className="mt-8 overflow-hidden"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
