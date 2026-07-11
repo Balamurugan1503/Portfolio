@@ -9,15 +9,24 @@ interface Message {
 }
 
 const predefinedResponses: Record<string, string> = {
-  "best project": "I'd recommend checking out **Fasal Sahayak** - it's my most impactful project! It uses ML to predict crop yields with 92% accuracy and was selected as a Grand Finalist in SIH 2025. It demonstrates my skills in Python, Scikit-Learn, Flask, and React.",
-  "ml skills": "My ML skills include:\n• **Scikit-Learn** - Used in Fasal Sahayak for crop yield prediction\n• **Pandas** - Data preprocessing and analysis\n• **LLMs** - Exposure during internship at DataSwitch\n\nI'm actively learning and applying ML in real projects!",
-  "flask": "I've used Flask extensively:\n• Built the backend for Fasal Sahayak\n• Created REST APIs during my internship\n• Integrated with MySQL databases\n\nIt's one of my go-to frameworks for Python backends!",
-  "internship": "I completed an internship at **DataSwitch Intelligence Solutions** in Chennai where I:\n• Designed and managed MySQL databases\n• Wrote optimized SQL queries\n• Integrated Flask backends\n• Gained hands-on experience with Docker and LLMs",
-  "contact": "You can reach me at:\n• **Email**: balamurugan.g@example.com\n• **Location**: Chennai, India\n• **LinkedIn/GitHub**: Links in the contact section below!\n\nI'm open to internships and collaborations!",
-  "education": "I'm a **Pre-Final Year CSE student** at Sri Venkateswara College of Engineering, Sriperumbudur. Focusing on Data Structures, Algorithms, DBMS, and AI. Also an active member of the college coding club!",
-  "hackathons": "I've participated in several hackathons:\n• **SIH 2025** - Grand Finalist 🏆\n• **SSN HackInfinity** - Special Mention\n• Multiple internal hackathon wins\n\nHackathons are where I thrive under pressure!",
-  "default": "I'm Bala's AI assistant! Ask me about:\n• Best projects to review\n• Skills in ML, Flask, Python\n• Internship experience\n• Hackathon achievements\n• How to contact Bala"
-};
+  "best project": "I'd recommend checking out **Waste Water Reuse**—it's one of my most impactful projects. It uses Machine Learning to optimize wastewater reuse and support sustainable agriculture. The project demonstrates my skills in Python, Scikit-learn, Flask/FastAPI, SQL, and React while showcasing end-to-end ML development.",
+
+  "ml skills": "My Machine Learning skills include:\n• **Scikit-learn** – Building and evaluating ML models\n• **Pandas & NumPy** – Data preprocessing and analysis\n• **Matplotlib & Seaborn** – Data visualization\n• **LLMs** – Basic hands-on experience with AI applications\n\nI'm continuously improving my ML skills by building real-world projects and solving practical problems.",
+
+  "flask": "I've worked extensively with Flask:\n• Built REST APIs for ML applications\n• Developed backend services for full-stack projects\n• Integrated Flask with MySQL databases\n• Designed CRUD operations and authentication APIs\n\nFlask is one of my preferred frameworks for lightweight Python backend development.",
+
+  "internship": "I completed a summer internship at **Zoho Corporation**, where I worked with the **ManageEngine** team. During the internship, I gained practical experience in backend development, debugging, API integration, database operations, and working in a professional software development environment.",
+
+  "contact": "You can reach me through:\n• **Email**: balamurugangvb@gmail.com\n• **Location**: Chennai, India\n• **LinkedIn**:https://www.linkedin.com/in/balamurugan-gnanasekaran/ \n• **GitHub**: https://github.com/Balamurugan1503\n\nI'm open to internships, collaborations, and software engineering opportunities.",
+
+  "education": "I'm a **Pre-Final Year B.E. Computer Science and Engineering student** at **Sri Venkateswara College of Engineering (SVCE), Sriperumbudur**. My interests include Data Structures & Algorithms, DBMS, Operating Systems, Machine Learning, and Full-Stack Development. I'm also an active member of the college coding club.",
+
+  "hackathons": "I've actively participated in multiple hackathons and technical competitions, where I've collaborated with teams to solve real-world problems using software and AI. These experiences have strengthened my problem-solving, teamwork, and rapid prototyping skills.",
+
+  "skills": "My technical skills include:\n• Languages: Python, Java, JavaScript, SQL\n• Frameworks: Flask, FastAPI, React\n• Databases: MySQL, MongoDB\n• Tools: Git, GitHub, Docker, VS Code\n• Libraries: Scikit-learn, Pandas, NumPy\n• Concepts: Data Structures & Algorithms, REST APIs, Machine Learning",
+
+  "default": "Hi! I'm Bala's AI assistant. Feel free to ask me about:\n• Projects and portfolio\n• Machine Learning and Python skills\n• Flask/FastAPI backend development\n• Internship experience\n• Technical skills\n• Education and achievements\n• Contact information"
+}
 
 const AIAssistant = () => {
   const [isOpen, setIsOpen] = useState(false);

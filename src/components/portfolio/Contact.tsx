@@ -141,7 +141,7 @@ const Contact = () => {
 
               <div className="space-y-6 my-10">
                 {[
-                  { icon: Mail, label: "Email", value: "balamurugangv@gmail.com" },
+                  { icon: Mail, label: "Email", value: "balamurugangvb@gmail.com" },
                   { icon: MapPin, label: "Location", value: "Chennai, Tamil Nadu, India" },
                   { icon: Phone, label: "mobile", value: "8489533066" },
                 ].map((item, i) => (
