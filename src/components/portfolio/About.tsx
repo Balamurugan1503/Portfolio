@@ -142,9 +142,8 @@ const About = () => {
               initial={{ opacity: 0, y: 20, filter: "blur(5px)" }}
               animate={isInView ? { opacity: 1, y: 0, filter: "blur(0px)" } : {}}
               transition={{ delay: 0.5, duration: 0.6 }}
-            >Pre-Final Year Computer Science Engineering student with industry experience as a Zoho Summer Intern and SIH 2025 Finalist. Passionate about building scalable applications, exploring AI and Machine Learning, and solving real-world problems through technology.
-
-              Skilled in Backend Development, REST APIs, Databases, Machine Learning, and Data Analysis, with hands-on experience in projects, hackathons, and collaborative development.
+            >Final-year Computer Science Engineering student with industry experience as a Zoho Summer Intern and recognition as a Smart India Hackathon 2025 Finalist. Passionate about developing scalable software solutions, exploring AI/ML technologies, and solving real-world challenges through innovation.
+              Experienced in developing backend applications, designing RESTful APIs, optimizing database operations, and building AI/ML-driven solutions. Strong foundation in software engineering, problem-solving, and transforming technical concepts into practical applications.
               <motion.strong
                 className="text-foreground relative inline-block"
                 whileHover={{ color: "hsl(var(--primary))" }}
